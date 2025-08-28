@@ -1,6 +1,19 @@
 body {
-    background-color: rgb(175, 239, 217);
+    background-color: #191C27;
 }
 /* p {
     color: antiquewhite; */
 /* } */
+h1 { 
+    color: #72e0d1;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+div { color: #72e0d1;}
+li { color: wheat;}
+.bold {
+    color:#72e0d1;
+}
+#sno { 
+    color: wheat;
+}
